@@ -76,9 +76,9 @@ Currently, I'm working with **C++ for DSA** while continuing to build frontend p
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">C++ DSA Series</h3>
-      <p align="center">A structured collection of DSA concepts, implementations and problem-solving practice in C++.</p>
-      <p align="center"><a href="https://github.com/BuildBy-Utkarsh/CPP-DSA-Series"><strong>View Repository →</strong></a></p>
+      <h3 align="center">Complete C++</h3>
+      <p align="center">My C++ learning journey focused on strengthening core programming fundamentals.<br/>Exploring OOP, STL, and memory management through hands-on practice.</p>
+      <p align="center"><a href="https://github.com/BuildBy-Utkarsh/complete-cpp"><strong>View Repository →</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">Web Development</h3>
